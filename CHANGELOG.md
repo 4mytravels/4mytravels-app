@@ -4,6 +4,10 @@ All notable changes to 4MyTravels will be documented in this file.
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-14
+
+- Android: R8 enabled for release builds (`enableMinifyInReleaseBuilds` + `enableShrinkResourcesInReleaseBuilds` via `expo-build-properties`), keep rule for op-sqlite's JSI bridge. Smaller APK, no functional changes. Requested in the F-Droid review.
+
 ## [1.1.3] - 2026-11-21
 
 ### Feature batch 2026-11-21

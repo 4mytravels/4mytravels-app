@@ -39,7 +39,18 @@ module.exports = ({ config }) => {
     ...config,
     plugins: [
       ...basePlugins,
-      'expo-build-properties',
+      [
+        'expo-build-properties',
+        {
+          android: {
+            // R8: shrink, optimize and obfuscate release builds (F-Droid review).
+            enableMinifyInReleaseBuilds: true,
+            enableShrinkResourcesInReleaseBuilds: true,
+            // op-sqlite (SQLCipher): JSI bridge is looked up from C++ by name.
+            extraProguardRules: '-keep class com.op.sqlite.** { *; }',
+          },
+        },
+      ],
       ...(isDev ? ['expo-dev-client'] : []),
     ],
     android: {

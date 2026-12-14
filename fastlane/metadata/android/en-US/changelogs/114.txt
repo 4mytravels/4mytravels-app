@@ -1,0 +1,1 @@
+Smaller, optimized release build: R8 code and resource shrinking enabled. No functional changes.

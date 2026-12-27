@@ -2,7 +2,10 @@
 
 Privacy-first travel expense tracker. Open source (React Native + Expo, GPL-3.0).
 
-**Download:** get the APK from the [Releases](https://github.com/4mytravels/4mytravels-app/releases) section.
+<a href="https://f-droid.org/packages/app.fourmytravels/"><img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="80"></a>
+
+**Download:** install from [F-Droid](https://f-droid.org/packages/app.fourmytravels/), or get the APK from the [Releases](https://github.com/4mytravels/4mytravels-app/releases) section.
+
 
 ![featureGraphic](fastlane/metadata/android/en-US/images/featureGraphic.png)
 
